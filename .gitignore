@@ -1,0 +1,72 @@
+# Python
+
+**pycache**/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+
+venv/
+env/
+ENV/
+.venv/
+
+# Environment variables
+
+.env
+.env.*
+
+# Jupyter Notebook
+
+.ipynb_checkpoints/
+
+# VS Code
+
+.vscode/
+
+# PyCharm
+
+.idea/
+
+# Distribution / packaging
+
+build/
+dist/
+*.egg-info/
+
+# Logs
+
+*.log
+
+# SQLite
+
+*.sqlite3
+*.db
+
+# Coverage
+
+.coverage
+htmlcov/
+.pytest_cache/
+
+# MyPy
+
+.mypy_cache/
+
+# OS files
+
+.DS_Store
+Thumbs.db
+
+# Model files (при необходимости)
+
+*.pt
+*.pth
+*.ckpt
+
+# Temporary files
+
+temp/
+tmp/
+*.tmp
+data/
